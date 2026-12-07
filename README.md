@@ -7,7 +7,7 @@ package managers and config conflicts. Allowing you to sprinkle in the smaller n
 
 I intend to keep this as a single file config with clear and helpful comments. Keeping it as close to stock as possible
 
-sth quite different from [my last (first) config](https://github.com/Joe-BN/Nvi); I made it back in 2023-24.
+sth quite different from [my last (first) config](https://github.com/Joe-BN/Nvim); I made it back in 2023-24.
 
 <br><br>
 Feel free to clone and add what you need.
