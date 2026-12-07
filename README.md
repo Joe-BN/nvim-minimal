@@ -1,5 +1,6 @@
 ### CRAZY SIMPLE NVIM CONFIG
-<img src="imgs/Screenshot%202026-12-07%20191958.png" alt="App Screenshot" width="900">
+<img src="imgs/Screenshot%202026-12-07%20195102.png" alt="App Screenshot" width="900">
+
 <br>
 I came to understand that Neovim has a lot to offer as is and recent updates have made it possible to configure it without having to fiddle around with
 package managers and config conflicts. Allowing you to sprinkle in the smaller niceties you desire; like color.
